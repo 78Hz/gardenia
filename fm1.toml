@@ -1,0 +1,23 @@
+# GARDENIA: a through-zero FM polysynth for the M-VAVE FM-1 (fm1-base's tools/build.py)
+name = "GARDENIA"
+id_prefix = "FM-1_63"           # package identity: dev builds FM-1_6300, releases FM-1_63XXYYZZ
+usb_manufacturer = "GARDENIA"
+usb_product = "GARDENIA FM-1"
+o2 = ["dsp/engine.c", "dsp/seq.c", "dsp/mpe.c", "dsp/tuning.c", "dsp/fx.c", "dsp/params.c", "dsp/presets.c"]
+include = ["dsp"]
+vendored = ["fm1-base/"]
+words = "words.tsv"
+ble = false
+backup = true
+backup_holds = "the setup and the user sounds"
+cpu2 = true                     # the second core: half the voices
+cpu2_fallback = true
+usb_host = true
+tagline = "a through-zero FM polysynth"
+licence = "MPL-2.0"
+author = "78Hz"
+description = "An eight-voice, two-part polysynth after the architecture of Frap Tools' Magnolia: linear through-zero FM, flip sync and a wavefolder on one oscillator, pulse width and harmonics on the other, resonant high-pass and low-pass filters with linear FM, three looping envelopes, three LFOs, a twelve-row matrix a part, per-voice morphing, arpeggiators, sequencers, distortion and two effects. An independent project, not made or endorsed by Frap Tools."
+tags = ["synth"]
+repo = "https://github.com/78Hz/gardenia"
+install = "https://github.com/78Hz/gardenia#installing"
+screenshot = "docs/img/screen.png"

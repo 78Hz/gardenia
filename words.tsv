@@ -1,0 +1,9 @@
+# GARDENIA's words for a screen reader (fm1-reader): the text on the screen <TAB> what to say.
+# url: https://78hz.github.io/gardenia/words/
+GARDENIA	gardenia
+FX 1	effect one
+FX 2	effect two
+HPF	high pass
+LPF	low pass
+OSC 1	oscillator one
+OSC 2	oscillator two
